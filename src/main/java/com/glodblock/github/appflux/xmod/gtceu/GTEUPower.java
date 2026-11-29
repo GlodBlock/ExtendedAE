@@ -6,7 +6,6 @@ import appeng.api.networking.storage.IStorageService;
 import com.glodblock.github.appflux.common.me.key.FluxKey;
 import com.glodblock.github.appflux.common.me.key.type.EnergyType;
 import com.gregtechceu.gtceu.api.capability.IEnergyContainer;
-import com.gregtechceu.gtceu.api.capability.compat.FeCompat;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
 import org.jetbrains.annotations.Nullable;
@@ -39,7 +38,7 @@ public record GTEUPower(IStorageService storage, IActionSource source, Supplier<
                 this.data.get().remove(TAG_NAME);
             }
         }
-        long packetSize = FeCompat.toFeLong(voltage, FeCompat.ratio(false));
+        long packetSize = EUtil.toFe(voltage);
         long toAdd = packetSize * amperage;
         long canAdd = this.storage.getInventory().insert(FluxKey.of(EnergyType.FE), toAdd, Actionable.SIMULATE, this.source);
         if (canAdd > 0) {
@@ -65,7 +64,7 @@ public record GTEUPower(IStorageService storage, IActionSource source, Supplier<
 
     @Override
     public long changeEnergy(long delta) {
-        delta = FeCompat.toFeLong(delta, FeCompat.ratio(false));
+        delta = EUtil.toFeSafe(delta);
         if (delta == 0) {
             return 0;
         } else if (delta > 0) {
@@ -77,13 +76,13 @@ public record GTEUPower(IStorageService storage, IActionSource source, Supplier<
 
     @Override
     public long getEnergyStored() {
-        return FeCompat.toEu(this.storage.getCachedInventory().get(FluxKey.of(EnergyType.FE)), FeCompat.ratio(false));
+        return EUtil.toEU(this.storage.getCachedInventory().get(FluxKey.of(EnergyType.FE)));
     }
 
     @Override
     public long getEnergyCapacity() {
         var space = this.storage.getInventory().insert(FluxKey.of(EnergyType.FE), Long.MAX_VALUE - 1, Actionable.SIMULATE, this.source);
-        long freeEu = space > 0 ? FeCompat.toEu(space, FeCompat.ratio(false)) : 0L;
+        long freeEu = space > 0 ? EUtil.toEU(space) : 0L;
         long storedEu = this.getEnergyStored();
         if (storedEu <= 0) {
             return freeEu;
