@@ -33,6 +33,12 @@ public class EnergyDistributeService implements IGridService, IGridServiceProvid
                 }
             }
         }
+        for (var dis : this.deprecatedSet) {
+            if (dis.isActive()) {
+                dis.distribute();
+                dis.charge();
+            }
+        }
     }
 
     @Override
@@ -63,6 +69,19 @@ public class EnergyDistributeService implements IGridService, IGridServiceProvid
 
     public void sleep(Level world, IEnergyDistributor node) {
         this.activeNodes.computeIfAbsent(world, w -> Collections.newSetFromMap(new IdentityHashMap<>())).remove(node);
+    }
+
+    // Old API for other mods
+    private final Set<IEnergyDistributor> deprecatedSet = Collections.newSetFromMap(new IdentityHashMap<>());
+
+    @Deprecated
+    public void sleep(IEnergyDistributor node) {
+        this.deprecatedSet.remove(node);
+    }
+
+    @Deprecated
+    public void wake(IEnergyDistributor node) {
+        this.deprecatedSet.add(node);
     }
 
 }
