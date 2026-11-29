@@ -133,7 +133,7 @@ public class PartFluxAccessor extends AEBasePart implements IEnergyDistributor {
     @Override
     public void setServiceHost(@Nullable EnergyDistributeService service) {
         if (service != null) {
-            service.wake(this);
+            service.wake(this.getLevel(), this);
         }
     }
 

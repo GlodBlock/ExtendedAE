@@ -109,7 +109,7 @@ public class TileFluxAccessor extends AENetworkBlockEntity implements IEnergyDis
     @Override
     public void setServiceHost(@Nullable EnergyDistributeService service) {
         if (service != null) {
-            service.wake(this);
+            service.wake(this.level, this);
         }
     }
 

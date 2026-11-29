@@ -16,7 +16,7 @@ public class EnergyDistributeService implements IGridService, IGridServiceProvid
 
     private final Map<IGridNode, IEnergyDistributor> distributors = new IdentityHashMap<>();
     // IdentityHashMap is faster
-    private final Set<IEnergyDistributor> activeNodes = Collections.newSetFromMap(new IdentityHashMap<>());
+    private final Map<Level, Set<IEnergyDistributor>> activeNodes = new IdentityHashMap<>();
 
     public EnergyDistributeService() {
         // NO-OP
@@ -24,10 +24,13 @@ public class EnergyDistributeService implements IGridService, IGridServiceProvid
 
     @Override
     public void onLevelEndTick(Level level) {
-        for (var dis : this.activeNodes) {
-            if (dis.isActive()) {
-                dis.distribute();
-                dis.charge();
+        var nodes = this.activeNodes.get(level);
+        if (nodes != null) {
+            for (var dis : nodes) {
+                if (dis.isActive()) {
+                    dis.distribute();
+                    dis.charge();
+                }
             }
         }
     }
@@ -37,7 +40,10 @@ public class EnergyDistributeService implements IGridService, IGridServiceProvid
         var node = this.distributors.get(gridNode);
         if (node != null) {
             node.setServiceHost(null);
-            this.activeNodes.remove(node);
+            var nodes = this.activeNodes.get(gridNode.getLevel());
+            if (nodes != null) {
+                nodes.remove(node);
+            }
             this.distributors.remove(gridNode);
         }
     }
@@ -51,12 +57,12 @@ public class EnergyDistributeService implements IGridService, IGridServiceProvid
         }
     }
 
-    public void wake(IEnergyDistributor node) {
-        this.activeNodes.add(node);
+    public void wake(Level world, IEnergyDistributor node) {
+        this.activeNodes.computeIfAbsent(world, w -> Collections.newSetFromMap(new IdentityHashMap<>())).add(node);
     }
 
-    public void sleep(IEnergyDistributor node) {
-        this.activeNodes.remove(node);
+    public void sleep(Level world, IEnergyDistributor node) {
+        this.activeNodes.computeIfAbsent(world, w -> Collections.newSetFromMap(new IdentityHashMap<>())).remove(node);
     }
 
 }

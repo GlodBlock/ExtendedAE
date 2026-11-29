@@ -163,9 +163,9 @@ public abstract class MixinPatternProviderLogic implements IUpgradeableObject, I
     public void af_$updateSleep() {
         if (this.af_$service != null) {
             if (this.af_$upgrades.isInstalled(AFItemAndBlock.INDUCTION_CARD)) {
-                this.af_$service.wake(this);
+                this.af_$service.wake(this.host.getBlockEntity().getLevel(), this);
             } else {
-                this.af_$service.sleep(this);
+                this.af_$service.sleep(this.host.getBlockEntity().getLevel(), this);
             }
         }
     }
