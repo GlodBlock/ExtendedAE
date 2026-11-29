@@ -118,6 +118,7 @@ public class EAESingletons {
     public static DeferredDataComponentType<Double> VOID_ENERGY;
     public static DeferredDataComponentType<ItemConfigModifier.ConfigSettings> MODIFIER_CONFIG_SETTINGS;
     public static DeferredDataComponentType<DirectionSet> DIRECTION_SET;
+    public static DeferredDataComponentType<TileVacuumInterface.VacuumSettings> VACUUM_SETTINGS;
 
     public static DeferredItem<@NotNull CommonItem> ENTRO_CRYSTAL;
     public static DeferredItem<@NotNull ItemEntroSeed> ENTRO_SEED;
@@ -209,6 +210,7 @@ public class EAESingletons {
         VOID_ENERGY = regHandler.comp("void_energy", Codec.DOUBLE, ByteBufCodecs.DOUBLE);
         MODIFIER_CONFIG_SETTINGS = regHandler.comp("modifier_config_settings", ItemConfigModifier.ConfigSettings.CODEC, ItemConfigModifier.ConfigSettings.STREAM_CODEC);
         DIRECTION_SET = regHandler.comp("direction_set", DirectionSet.CODEC, DirectionSet.STREAM_CODEC);
+        VACUUM_SETTINGS = regHandler.comp("vacuum_settings", TileVacuumInterface.VacuumSettings.CODEC, TileVacuumInterface.VacuumSettings.STREAM_CODEC);
         ENTRO_BUD_SMALL = regHandler.block("entro_cluster_small", prop -> new BlockEntroCluster(prop, 0, 3, 4));
         ENTRO_BUD_MEDIUM = regHandler.block("entro_cluster_medium", prop -> new BlockEntroCluster(prop, 1, 4, 3));
         ENTRO_BUD_LARGE = regHandler.block("entro_cluster_large", prop -> new BlockEntroCluster(prop, 2, 5, 3));
