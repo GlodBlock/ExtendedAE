@@ -118,11 +118,11 @@ public class EnergyTicker implements IEnergyDistributor {
     }
 
     public void updateSleep() {
-        if (this.service != null) {
+        if (this.service != null && this.tile != null) {
             if (this.controller.getAsBoolean()) {
-                this.service.wake(this);
+                this.service.wake(this.tile.getLevel(), this);
             } else {
-                this.service.sleep(this);
+                this.service.sleep(this.tile.getLevel(), this);
             }
         }
     }
