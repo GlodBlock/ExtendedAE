@@ -34,7 +34,7 @@ public class FluxKeyRenderHandler implements AEKeyRenderHandler<FluxKey> {
     public void drawOnBlockFace(PoseStack poseStack, MultiBufferSource buffers, FluxKey what, float scale, int combinedLight, Level level) {
         var type = what.getEnergyType();
         var sprite = Minecraft.getInstance().getTextureAtlas(InventoryMenu.BLOCK_ATLAS).apply(type.getIcon());
-        var color = 0xFFFFFF;
+        var color = 0xFFFFFFFF;
 
         poseStack.pushPose();
         poseStack.translate(0, 0, 0.01f);
