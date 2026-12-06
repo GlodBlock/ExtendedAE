@@ -154,7 +154,7 @@ public class TileVacuumInterface extends AENetworkedBlockEntity implements IConf
     }
 
     private void fastUpdate() {
-        if (this.level != null && !this.isRemoved() && !notLoaded()) {
+        if (this.level != null && !this.isRemoved() && !this.notLoaded()) {
             BlockState currentState = getBlockState();
             this.level.sendBlockUpdated(this.worldPosition, currentState, currentState, Block.UPDATE_NEIGHBORS);
         }
