@@ -199,7 +199,7 @@ public class TileCircuitCutter extends AENetworkedPoweredBlockEntity implements 
             this.isWorking = newIsWorking;
             changed = true;
         }
-        int newProgress = data.readInt();
+        int newProgress = data.readDouble();
         if (this.progress != newProgress) {
             this.progress = newProgress;
             changed = true;
