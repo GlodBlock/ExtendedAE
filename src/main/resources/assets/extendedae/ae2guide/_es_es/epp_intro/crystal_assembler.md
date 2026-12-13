@@ -12,7 +12,7 @@ item_ids:
 # Ensamblador de cristales
 
 <Row>
-<BlockImage id="extendedae:crystal_assembler" scale="8"></BlockImage>
+<BlockImage id="extendedae:crystal_assembler" p:working="true" scale="8"></BlockImage>
 </Row>
 
 Esos dispositivos extendidos son demasiado complejos para que la mesa de trabajo los fabrique, y necesitarás un ensamblador de cristales para fabricar la mayoría de ellos.

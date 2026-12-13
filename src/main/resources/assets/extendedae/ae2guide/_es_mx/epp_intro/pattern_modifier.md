@@ -31,14 +31,14 @@ Después de x10:
 
 ![PM2](../pic/pm2.png)
 
-También puede borrar todo el contenido de los patrones y convertirlos en patrones en blanco haciendo clic en el botón borrar.
+También puedes borrar todo el contenido de los patrones y convertirlos en patrones en blanco haciendo clic en el botón borrar.
 
 ### Notas:
 
- - La división solo funciona cuando la cantidad es divisible. Por ejemplo, el botón ÷2 no funcionará cuando el patrón requiera 3x
+- La división solo funciona cuando la cantidad es divisible. Por ejemplo, el botón ÷2 no funcionará cuando el patrón requiera 3x
 de roca como entrada, porque 3÷2 es 1.5.
 
- - El botón de multiplicación tiene un límite (999999). No puede hacer que la cantidad de un solo ingrediente supere este número.
+- El botón de multiplicación tiene un límite (999999). No puede hacer que la cantidad de un solo ingrediente supere este número.
 
 ## Modo reemplazar
 

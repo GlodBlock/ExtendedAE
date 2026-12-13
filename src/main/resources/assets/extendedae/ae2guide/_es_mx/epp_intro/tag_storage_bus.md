@@ -21,9 +21,9 @@ Aquí hay algunos ejemplos:
 
 - Solo aceptar minerales crudos
 
-c:raw_materials/*
+`c:raw_materials/*`
 
 - Aceptar todos los lingotes y gemas
 
-c:ingots/* | c:gems/*
+`c:ingots/* | c:gems/*`
 
