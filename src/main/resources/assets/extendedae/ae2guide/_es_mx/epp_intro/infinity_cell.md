@@ -12,11 +12,11 @@ item_ids:
 
 # Celda ME infinita
 
-Un sumidero fácil de agua y piedra labrada pero en forma de celda de almacenamiento.
+Una fuente y un sumidero prácticos de agua y piedra labrada ilimitadas, en forma de celda de almacenamiento.
 
 <Row>
 <ItemImage id="extendedae:infinity_water_cell" scale="4"></ItemImage>
 <ItemImage id="extendedae:infinity_cobblestone_cell" scale="4"></ItemImage>
 </Row>
 
-Contienen 2.1 mil millones de objetos/fluidos, y puedes extraer piedra labrada/agua infinita de ellos o inyectar piedra labrada/agua infinita en ellos.
+Cada celda tiene una capacidad de 2.1 mil millones de unidades, y puedes extraer o insertar cantidades ilimitadas de piedra labrada o agua.

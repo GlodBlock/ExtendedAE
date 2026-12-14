@@ -12,7 +12,7 @@ item_ids:
 # Cortador de circuitos
 
 <Row gap="20">
-<BlockImage id="extendedae:circuit_cutter" scale="8"></BlockImage>
+<BlockImage id="extendedae:circuit_cutter" p:working="true" scale="8"></BlockImage>
 </Row>
 
 ¿No puedes tolerar la lenta velocidad del prensador? ¡Ahora tenemos el cortador de circuitos! Puede cortar bloques de material en
