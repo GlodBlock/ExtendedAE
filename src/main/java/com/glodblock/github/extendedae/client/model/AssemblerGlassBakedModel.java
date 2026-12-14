@@ -189,14 +189,17 @@ public class AssemblerGlassBakedModel implements DynamicBlockStateModel {
     }
 
     private void putVertex(QuadBakingVertexConsumer builder, Material.Baked backed, Vec3i normal, float x, float y, float z, float u, float v) {
-        try (var sprite = backed.sprite()) {
-            builder.addVertex(x, y, z);
-            builder.setColor(1.0f, 1.0f, 1.0f, 1.0f);
-            builder.setNormal((float) normal.getX(), (float) normal.getY(), (float) normal.getZ());
-            u = sprite.getU(u);
-            v = sprite.getV(v);
-            builder.setUv(u, v);
-        }
+        // The sprite belongs to the block atlas: it must not be closed here. Closing it (as a try-with-resources did)
+        // frees the sprite's images, and if the model is baked before the atlas is uploaded (e.g. when another mod
+        // probes models during ModelEvent.ModifyBakingResult) the upload then reads freed memory and crashes the driver.
+        //noinspection resource
+        var sprite = backed.sprite();
+        builder.addVertex(x, y, z);
+        builder.setColor(1.0f, 1.0f, 1.0f, 1.0f);
+        builder.setNormal((float) normal.getX(), (float) normal.getY(), (float) normal.getZ());
+        u = sprite.getU(u);
+        v = sprite.getV(v);
+        builder.setUv(u, v);
     }
 
     private float getU0(int index) {
