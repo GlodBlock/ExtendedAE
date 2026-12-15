@@ -23,7 +23,7 @@ public class EnergyConversion implements ResourceConversion<EnergyResource> {
 
     @Override
     public EnergyResource getVariant(@Nullable AEKey key) {
-        return key == null ? EnergyResource.EMPTY : EnergyResource.INSTANCE;
+        return key instanceof FluxKey ? EnergyResource.INSTANCE : EnergyResource.EMPTY;
     }
 
     @Override
