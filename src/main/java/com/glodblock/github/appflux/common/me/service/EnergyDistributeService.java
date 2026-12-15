@@ -55,6 +55,8 @@ public class EnergyDistributeService implements IGridService, IGridServiceProvid
                 nodes.remove(node);
             }
             this.distributors.remove(gridNode);
+            // Clear old node
+            this.deprecatedSet.remove(node);
         }
     }
 
