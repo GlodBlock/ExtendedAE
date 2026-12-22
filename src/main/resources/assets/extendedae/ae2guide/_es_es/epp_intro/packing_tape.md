@@ -12,7 +12,7 @@ item_ids:
 
 # Cinta de embalaje ME
 
-La cinta de embalaje ME puede empaquetar dispositivos ME en el mundo en un objeto de dispositivo empaquetado
+La cinta de embalaje ME puede empaquetar dispositivos ME en el mundo en un objeto de dispositivo empaquetado.
 
 <Row>
 <ItemImage id="extendedae:me_packing_tape" scale="4"></ItemImage>
@@ -24,11 +24,11 @@ La cinta de embalaje ME puede empaquetar dispositivos ME en el mundo en un objet
 Haz clic derecho agachado en el dispositivo ME con la cinta, y puedes obtener un objeto de paquete de él. Todas las configuraciones
 e inventario del dispositivo se mantendrán. Puede ser muy útil cuando estás moviendo tu configuración ME.
 
-Tenga en cuenta que la cinta de embalaje ME solo es compatible con los dispositivos de la lista, la lista de dispositivos es configurable.
+Ten en cuenta que la cinta de embalaje ME solo es compatible con los dispositivos de la lista, la lista de dispositivos es configurable.
 
 ### Lista predeterminada
 
-|                                      Device                                       |                                 Name                                  |
+|                                    Dispositivo                                    |                                Nombre                                 |
 |:---------------------------------------------------------------------------------:|:---------------------------------------------------------------------:|
 |    <ItemImage id="extendedae:ex_interface_part" scale="3"></ItemImage>     |    <ItemLink id="extendedae:ex_interface_part"></ItemLink>     |
 | <ItemImage id="extendedae:ex_pattern_provider_part" scale="3"></ItemImage> | <ItemLink id="extendedae:ex_pattern_provider_part"></ItemLink> |
