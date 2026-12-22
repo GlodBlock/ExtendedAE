@@ -2,9 +2,14 @@
   "type": "extendedae:crystal_assembler",
   "input_items": [
     {
-      "ingredient": {
-        "tag": "ae2:pattern_provider"
-      }
+      "ingredient": [
+        {
+          "item": "ae2:pattern_provider"
+        },
+        {
+          "item": "ae2:cable_pattern_provider"
+        }
+      ]
     },
     {
       "amount": 3,
