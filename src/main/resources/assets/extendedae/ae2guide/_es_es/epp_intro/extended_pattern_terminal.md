@@ -1,7 +1,7 @@
 ---
 navigation:
     parent: epp_intro/epp_intro-index.md
-    title: Terminal de acceso a patrones ME extendido
+    title: Terminal de acceso a patrones ME extendida
     icon: extendedae:ex_pattern_access_part
 categories:
 - extended devices
@@ -10,9 +10,9 @@ item_ids:
 - extendedae:wireless_ex_pat
 ---
 
-# Terminal de acceso a patrones ME extendido
+# Terminal de acceso a patrones ME extendida
 
-La terminal de acceso a patrones ME extendido proporciona 3 funciones adicionales en comparación con una <ItemLink id="ae2:pattern_access_terminal" />.
+La terminal de acceso a patrones ME extendida proporciona 3 funciones adicionales en comparación con una <ItemLink id="ae2:pattern_access_terminal" />.
 
 <Row gap="20">
 <GameScene zoom="6" background="transparent">

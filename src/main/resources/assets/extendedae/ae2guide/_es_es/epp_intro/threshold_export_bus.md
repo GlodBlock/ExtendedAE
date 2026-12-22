@@ -25,4 +25,4 @@ El umbral de cobre se establece en 128, por lo que exporta cobre cuando el cobre
 
 ![GUI](../pic/thr_bus_gui2.png)
 
-El umbral es el mismo que el anterior, pero el modo se establece en DEBAJO. exporta cobre cuando el cobre almacenado está por debajo de 128.
+El umbral es el mismo que el anterior, pero el modo se establece en DEBAJO. Exporta cobre cuando el cobre almacenado está por debajo de 128.
