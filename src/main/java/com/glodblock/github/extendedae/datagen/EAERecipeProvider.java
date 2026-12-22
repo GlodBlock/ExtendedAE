@@ -66,7 +66,7 @@ public class EAERecipeProvider extends RecipeProvider {
         // Extended Pattern Provider
         CrystalAssemblerRecipeBuilder
                 .assemble(EAESingletons.EX_PATTERN_PROVIDER, this.items, this.fluids)
-                .input(ConventionTags.PATTERN_PROVIDER)
+                .input(Ingredient.of(AEBlocks.PATTERN_PROVIDER, AEParts.PATTERN_PROVIDER))
                 .input(AEItems.CAPACITY_CARD, 3)
                 .input(Blocks.CRAFTING_TABLE, 3)
                 .input(EAESingletons.CONCURRENT_PROCESSOR)
