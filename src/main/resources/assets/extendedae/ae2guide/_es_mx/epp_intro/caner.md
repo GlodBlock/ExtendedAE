@@ -21,7 +21,7 @@ Necesita energía para funcionar y cada operación cuesta 80 AE.
 
 ![GUI](../pic/caner_gui.png)
 
-Solo se llena fluidos por defecto, necesita instalar el addon correspondiente para llenarlo con otras cosas.
+Por defecto solo llena fluidos; necesitas instalar el addon correspondiente para llenar otras cosas.
 
 ### Addons soportados:
 - Applied Flux
@@ -44,7 +44,7 @@ Una configuración simple para la envasadora ME. La envasadora ME expulsará aut
 
 El patrón solo debe contener las cosas a llenar y el recipiente a llenar. Aquí hay algunos ejemplos:
 
-Llenar el cubo de agua:
+Llenar la cubeta de agua:
 
 ![P1](../pic/fill_water.png)
 
@@ -55,4 +55,4 @@ Cargar la tableta de energía (requiere Applied Flux):
 
 ## Desenvasando
 
-La envasadora ME también puede vaciar cosas de un contenedor en modo vacío. Necesitas cambiar las entradas y salidas en el patrón.
+La envasadora ME también puede vaciar cosas de un contenedor en modo de vaciado. Necesitas cambiar las entradas y salidas en el patrón.

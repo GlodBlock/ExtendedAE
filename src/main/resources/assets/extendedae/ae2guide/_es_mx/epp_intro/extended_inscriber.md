@@ -19,6 +19,6 @@ El prensador extendido es un <ItemLink id="ae2:inscriber" /> avanzado.
 
 Puede ejecutar 4 trabajos de grabado al mismo tiempo.
 
-Hay un botón que le permite cambiar el tamaño máximo del stack de su inventario como el normal.
+Hay un botón que te permite cambiar el tamaño máximo del stack de su inventario como el normal.
 
 Se sugiere establecer el tamaño del stack en 1 cuando se usa con un <ItemLink id="ae2:pattern_provider" /> para evitar posibles problemas.

@@ -30,4 +30,4 @@ de degradación de los brotadores de fluix entroizado es inevitable, y finalment
 Teóricamente, puedes obtener ~10 de <ItemLink id="extendedae:entro_crystal" /> de un fluix completamente entroizado sin el encantamiento de fortuna.
 
 El brotador de fluix entroizado siempre dejará caer **un** <ItemLink id="extendedae:entro_dust" /> cuando se rompa, independientemente de su estado.
-El racimo de entro dejará caer <ItemLink id="extendedae:entro_shard" /> cuando no esté completamente crecido.
+El brote de entro dejará caer <ItemLink id="extendedae:entro_shard" /> cuando no esté completamente crecido.
