@@ -17,4 +17,4 @@ item_ids:
 
 El puerto de E/S ME extendido funciona 8 veces más rápido que el <ItemLink id="ae2:io_port" /> normal.
 
-También tienen más ranuras de mejora en comparación con los normales.
+También tiene más ranuras de mejora que el normal.

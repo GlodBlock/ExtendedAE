@@ -28,7 +28,7 @@ item_ids:
 </Row>
 
 La matriz ensambladora es una estructura multibloque. Es una combinación del <ItemLink id="ae2:molecular_assembler" /> y el <ItemLink id="ae2:pattern_provider" />.
-Puede ejecutar muchos trabajos de fabricación al mismo tiempo (con suficientes <ItemLink id="ae2:crafting_accelerator" /> en su red ME) y ahorrar canales para usted.
+Puede ejecutar muchos trabajos de fabricación al mismo tiempo (con suficientes <ItemLink id="ae2:crafting_accelerator" /> en tu red ME) y ahorrarte canales.
 
 ## Estructura
 
@@ -68,4 +68,4 @@ Hacer clic derecho en una matriz ensambladora formada y en línea abrirá su int
 
 ![GUI](../pic/assembler_matrix.png)
 
-Puedes colocar o buscar patrones en él y ver cuántos trabajos de fabricación está ejecutando.
+Puedes colocar o buscar patrones en ella y ver cuántos trabajos de fabricación está ejecutando.

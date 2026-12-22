@@ -21,8 +21,8 @@ El bus de exportación ME preciso exporta objetos/fluidos en cantidades específ
 
 ![GUI](../pic/pre_bus_gui1.png)
 
-Esto significa exportar 3 piedras por operación. Deja de exportar cuando la cantidad de piedras es inferior a 3 en la red.
+Esto significa exportar 3 unidades de roca por operación. Deja de exportar cuando la cantidad de roca es inferior a 3 en la red.
 
 ![GUI](../pic/pre_bus_gui2.png)
 
-También deja de exportar cuando el contenedor de destino no puede contener todo lo que exportó. El cofre solo puede contener 2 piedras más ahora, por lo que el bus de exportación se detiene.
+También deja de exportar cuando el contenedor de destino no puede contener todo lo que exportó. El cofre solo puede contener 2 unidades más de roca ahora, por lo que el bus de exportación se detiene.

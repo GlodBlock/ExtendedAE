@@ -35,8 +35,8 @@ También puedes borrar todo el contenido de los patrones y convertirlos en patro
 
 ### Notas:
 
-- La división solo funciona cuando la cantidad es divisible. Por ejemplo, el botón ÷2 no funcionará cuando el patrón requiera 3x
-de roca como entrada, porque 3÷2 es 1.5.
+- La división solo funciona cuando la cantidad es divisible. Por ejemplo, el botón ÷2 no funcionará cuando el patrón requiera 3 unidades
+de piedra labrada como entrada, porque 3÷2 es 1.5.
 
 - El botón de multiplicación tiene un límite (999999). No puede hacer que la cantidad de un solo ingrediente supere este número.
 

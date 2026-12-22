@@ -9,7 +9,7 @@ item_ids:
 - extendedae:active_formation_plane
 ---
 
-# Plano de formación activa ME
+# Plano de formación ME activo
 
 <GameScene zoom="8" background="transparent">
   <ImportStructure src="../structure/cable_active_formation_plane.snbt"></ImportStructure>

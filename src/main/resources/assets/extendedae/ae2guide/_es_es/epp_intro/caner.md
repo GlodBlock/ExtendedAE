@@ -15,13 +15,13 @@ item_ids:
 
 ¡La envasadora ME es una máquina que "envasa" cosas, incluyendo fluidos, gas del Mekanism, maná del Botania e incluso energía!
 
-La primera ranura es para lo que se va a llenar y la segunda ranura es para con qué se va a llenar.
+La primera ranura es para el material de relleno (con qué se llena), y la segunda ranura es para el objeto que se va a llenar.
 
 Necesita energía para funcionar y cada operación cuesta 80 AE.
 
 ![GUI](../pic/caner_gui.png)
 
-Solo se llena fluidos por defecto, necesita instalar el addon correspondiente para llenarlo con otras cosas.
+Por defecto solo llena fluidos; necesitas instalar el addon correspondiente para llenar otras cosas.
 
 ### Addons soportados:
 - Applied Flux
@@ -48,11 +48,11 @@ Llenar el cubo de agua:
 
 ![P1](../pic/fill_water.png)
 
-Tableta de energía de poder (Necesita Applied Flux instalado):
+Cargar una tableta de energía (requiere Applied Flux):
 
 ![P1](../pic/fill_energy.png)
 
 
 ## Vaciado
 
-La envasadora ME también puede vaciar cosas de un contenedor en modo vacío. Necesitas cambiar las entradas y salidas en el patrón.
+La envasadora ME también puede vaciar cosas de un contenedor en modo de vaciado. Necesitas cambiar las entradas y salidas en el patrón.
