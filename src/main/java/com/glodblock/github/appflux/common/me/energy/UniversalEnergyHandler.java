@@ -22,20 +22,31 @@ public class UniversalEnergyHandler {
 
     private static final ArrayList<Pair<BlockCapability<?, Direction>, Handler<?>>> HANDLERS = new ArrayList<>();
     private static final Handler<EnergyHandler> DEFAULT = (accepter, storage, source) -> {
+        int actuallyDrained = 0;
         try (var transaction = Transaction.openRoot()) {
             int toAdd = (int) Math.min(Math.min(accepter.getCapacityAsLong() - accepter.getAmountAsLong(), AFConfig.getFluxAccessorIO()), Integer.MAX_VALUE);
+            toAdd = (int) storage.getInventory().extract(FluxKey.of(EnergyType.FE), toAdd, Actionable.SIMULATE, source);
             if (toAdd > 0) {
-                var drained = storage.getInventory().extract(FluxKey.of(EnergyType.FE), toAdd, Actionable.MODULATE, source);
-                if (drained > 0) {
-                    var actuallyDrained = accepter.insert((int) drained, transaction);
-                    var differ = drained - actuallyDrained;
-                    if (differ > 0) {
-                        storage.getInventory().insert(FluxKey.of(EnergyType.FE), differ, Actionable.MODULATE, source);
-                    }
+                var actuallyAdded = accepter.insert(toAdd, transaction);
+                actuallyDrained = (int) storage.getInventory().extract(FluxKey.of(EnergyType.FE), actuallyAdded, Actionable.MODULATE, source);
+                if (actuallyAdded == actuallyDrained) {
+                    // Success
                     transaction.commit();
                     return actuallyDrained;
                 }
             }
+        }
+        // The output and input amount doesn't match
+        if (actuallyDrained > 0) {
+            try (var transaction = Transaction.openRoot()) {
+                accepter.insert(actuallyDrained, transaction);
+                transaction.commit();
+                return actuallyDrained;
+            }
+        }
+        var fallback = EnergyCasters.lookup(accepter.getClass());
+        if (fallback != null) {
+            return fallback.send(accepter, storage, source);
         }
         return 0;
     };

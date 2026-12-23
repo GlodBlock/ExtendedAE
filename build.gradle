@@ -90,6 +90,10 @@ repositories {
         name = "Modmaven"
         url = uri("https://modmaven.dev/")
     }
+    maven {
+        name = "EnderIO"
+        url = "https://maven.rover656.dev/releases"
+    }
     mavenCentral()
 }
 
@@ -103,6 +107,7 @@ dependencies {
 	compileOnly "mezz.jei:jei-26.1.2-neoforge:29.5.0.26"
     compileOnly "curse.maven:jade-324717:8068368"
     compileOnly "curse.maven:wireless-chargers-510656:8393817"
+    compileOnly "com.enderio:enderio:9.0.8-alpha"
     // runtime test
     runtimeOnly "curse.maven:jade-324717:8068368"
 	runtimeOnly "mezz.jei:jei-26.1.2-neoforge:29.5.0.26"

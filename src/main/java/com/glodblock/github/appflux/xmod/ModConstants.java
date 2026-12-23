@@ -6,5 +6,6 @@ public class ModConstants {
     public static final String GP = "grandpower";
     public static final String MI = "modern_industrialization";
     public static final String FN = "fluxnetworks";
+    public static final String EIO = "enderio";
 
 }
